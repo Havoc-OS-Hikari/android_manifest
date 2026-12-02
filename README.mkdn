@@ -1,10 +1,10 @@
-Havoc-OS
+Havoc-OS-Hikari
 ===========
 
 
 Getting Started
 ---------------
-To get started with the Havoc-OS sources, you'll need to get
+To get started with the Havoc-OS-Hikari sources, you'll need to get
 familiar with [Git and Repo](https://source.android.com/setup/develop).
 
 
@@ -17,7 +17,7 @@ To create them run:
 
 ```bash
    mkdir -p ~/bin
-   mkdir -p ~/havoc
+   mkdir -p ~/havoc-hikari
 ```
 
 Install the Repository
@@ -31,7 +31,7 @@ You may need to reboot for these changes to take effect.
 Now enter the following to initialize the repository:
 
 ```bash
-   cd ~/havoc
+   cd ~/havoc-hikari
 ```
 
 
@@ -39,14 +39,14 @@ To initialize your local repository, use this command:
 ------------------------------------------------------
 
 ```bash
-   repo init -u https://github.com/Havoc-OS/android_manifest.git -b thirteen --git-lfs
+   repo init -u https://github.com/Havoc-OS-Hikari/android_manifest.git -b thirteen --git-lfs
 ```
   
 To Sync the source:
 ----------------
 
 ```bash
-  repo sync -c -j$(nproc --all) --force-sync --no-clone-bundle --no-tags
+  repo sync -c -j12 --force-sync --no-clone-bundle --no-tags
 ```
 
 
@@ -67,4 +67,4 @@ Enter the number of the build you want to start and press enter
 Applying for Maintainership
 ---------------
 
-If you have successfully built for your device and want to apply for maintainership then drop in a message to SKULSHADY on Telegrams.
+If you have successfully built for your device and want to apply for maintainership then drop in a message to Rahmat Sobrian on Telegrams.
